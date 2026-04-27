@@ -4,7 +4,7 @@ Telegram Financial News Bot
 - Fetches RSS from ForexLive, Investing.com, CoinDesk every 15 min
 - Detects high-impact keywords
 - Analyzes impact on major assets
-- Sends alerts, 9 AM brief, 11 PM recap
+- Sends alerts, 7 AM brief, 11 PM recap
 """
 
 import urllib.request
